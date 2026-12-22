@@ -1,1 +1,18 @@
+database: A database is an organized collection of electronic data that you can store, search, update,
+and protect—typically through software called a database management system (DBMS).
 
+attribute: an attribute is a property or characteristic of an entity.
+field(column): A column in a table with a name, data type, and constraints.
+record(row): a single, complete entry of related data—usually stored as a horizontal row inside a table
+
+types of databases:
+1. Heirarchical
+2. Relational
+3. Non-relational
+4. Object-oriented
+
+Types of NoSQL databses:
+1. Document
+2. Column
+3. Graph
+4. Key-value stores
